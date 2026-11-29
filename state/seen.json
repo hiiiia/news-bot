@@ -50,7 +50,7 @@
   "toss-tech"
  ],
  "meta": {
-  "summary_warn_at": 1795897140
+  "summary_warn_at": 1795938118
  },
  "ids": {
   "bleeping:https://www.bleepingcomputer.com/news/apple/apple-backports-coregraphics-zero-day-patches-to-older-iphones/": 1793103983,
@@ -289,6 +289,7 @@
   "bleeping:https://www.bleepingcomputer.com/news/security/university-of-copenhagen-data-breach-exposes-data-of-525-000-people/": 1793079614,
   "bleeping:https://www.bleepingcomputer.com/news/security/unm-health-ransomware-attack-disrupts-patient-care-surgeries/": 1793139938,
   "bleeping:https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/": 1795897139,
+  "bleeping:https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/": 1795938117,
   "bleeping:https://www.bleepingcomputer.com/news/security/us-bans-mexc-crypto-exchange-over-sanctions-evasion-cybercrime-links/": 1794263500,
   "bleeping:https://www.bleepingcomputer.com/news/security/us-charges-two-canadians-accused-of-hacking-us-universities/": 1793822038,
   "bleeping:https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/": 1794680263,
@@ -5593,7 +5594,11 @@
   "nvd:CVE-2026-138003": 1795852975,
   "nvd:CVE-2026-138004": 1795852976,
   "nvd:CVE-2026-138034": 1795852973,
+  "nvd:CVE-2026-138082": 1795938111,
+  "nvd:CVE-2026-138090": 1795938112,
+  "nvd:CVE-2026-138091": 1795938114,
   "nvd:CVE-2026-138154": 1795852978,
+  "nvd:CVE-2026-138165": 1795938115,
   "nvd:CVE-2026-14467": 1793365889,
   "nvd:CVE-2026-14492": 1795121341,
   "nvd:CVE-2026-14571": 1793193137,
