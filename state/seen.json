@@ -50,7 +50,7 @@
   "toss-tech"
  ],
  "meta": {
-  "summary_warn_at": 1795984921
+  "summary_warn_at": 1796028160
  },
  "ids": {
   "bleeping:https://www.bleepingcomputer.com/news/apple/apple-backports-coregraphics-zero-day-patches-to-older-iphones/": 1793103983,
@@ -5604,6 +5604,11 @@
   "nvd:CVE-2026-138226": 1795984917,
   "nvd:CVE-2026-138227": 1795984919,
   "nvd:CVE-2026-138274": 1795984920,
+  "nvd:CVE-2026-138355": 1796028154,
+  "nvd:CVE-2026-138361": 1796028156,
+  "nvd:CVE-2026-138362": 1796028157,
+  "nvd:CVE-2026-138365": 1796028159,
+  "nvd:CVE-2026-138445": 1796028153,
   "nvd:CVE-2026-14467": 1793365889,
   "nvd:CVE-2026-14492": 1795121341,
   "nvd:CVE-2026-14571": 1793193137,
