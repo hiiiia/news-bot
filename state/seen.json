@@ -50,7 +50,7 @@
   "toss-tech"
  ],
  "meta": {
-  "summary_warn_at": 1796028160
+  "summary_warn_at": 1796092497
  },
  "ids": {
   "bleeping:https://www.bleepingcomputer.com/news/apple/apple-backports-coregraphics-zero-day-patches-to-older-iphones/": 1793103983,
@@ -1807,6 +1807,7 @@
   "ghsa:GHSA-26mh-57q7-jfvr": 1793314329,
   "ghsa:GHSA-26p8-2jq9-3vq9": 1793139979,
   "ghsa:GHSA-28qf-cpwq-vmc2": 1794867567,
+  "ghsa:GHSA-2cvj-x8hg-6wcq": 1796092496,
   "ghsa:GHSA-2f3w-v7f5-vpgx": 1794514038,
   "ghsa:GHSA-2h4w-29cv-2cmv": 1794340381,
   "ghsa:GHSA-2hjf-7455-w946": 1795206748,
@@ -1829,6 +1830,7 @@
   "ghsa:GHSA-3h63-w8jq-rrf2": 1795121341,
   "ghsa:GHSA-3hch-x692-6qj3": 1794340381,
   "ghsa:GHSA-3j72-p6qg-6xp7": 1792757018,
+  "ghsa:GHSA-3r7g-mq96-7hhc": 1796092494,
   "ghsa:GHSA-3r8g-jcqq-3p5j": 1794867567,
   "ghsa:GHSA-3rp8-rxj8-mvjw": 1794867567,
   "ghsa:GHSA-3w55-933p-8pv5": 1793139938,
@@ -1889,6 +1891,7 @@
   "ghsa:GHSA-743w-g9pf-8p94": 1795729404,
   "ghsa:GHSA-78g4-xqwv-q3g8": 1792757033,
   "ghsa:GHSA-7984-qgvg-3j9c": 1793426191,
+  "ghsa:GHSA-7c2r-jhm9-43vf": 1796092493,
   "ghsa:GHSA-7hvw-3c2q-45qg": 1795159787,
   "ghsa:GHSA-7mr3-28h5-m5vx": 1794032000,
   "ghsa:GHSA-7mxv-7h3q-9324": 1794867567,
@@ -3145,6 +3148,7 @@
   "kev:CVE-2026-123218": 1794263500,
   "kev:CVE-2026-123890": 1795206778,
   "kev:CVE-2026-124194": 1794340420,
+  "kev:CVE-2026-125160": 1796092490,
   "kev:CVE-2026-125350": 1794340419,
   "kev:CVE-2026-129243": 1795814840,
   "kev:CVE-2026-129448": 1795206748,
@@ -3167,6 +3171,7 @@
   "kev:CVE-2026-41709": 1793227453,
   "kev:CVE-2026-46300": 1793227450,
   "kev:CVE-2026-48356": 1793139977,
+  "kev:CVE-2026-61500": 1796092492,
   "kev:CVE-2026-76418": 1793314367,
   "kev:CVE-2026-76466": 1795206779,
   "kev:CVE-2026-76519": 1792757018,
