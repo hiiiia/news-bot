@@ -50,7 +50,7 @@
   "toss-tech"
  ],
  "meta": {
-  "summary_warn_at": 1796180608
+  "summary_warn_at": 1796284146
  },
  "ids": {
   "bleeping:https://www.bleepingcomputer.com/news/apple/apple-backports-coregraphics-zero-day-patches-to-older-iphones/": 1793103983,
@@ -1940,6 +1940,7 @@
   "ghsa:GHSA-9v9v-9qvf-h2hj": 1792757018,
   "ghsa:GHSA-9x8x-crjq-g64h": 1795159787,
   "ghsa:GHSA-c3cj-3p6p-j822": 1795159787,
+  "ghsa:GHSA-c3rg-jwq9-3233": 1796284140,
   "ghsa:GHSA-c4hm-4h84-2cf3": 1795559755,
   "ghsa:GHSA-c4qx-w738-7hr3": 1792757018,
   "ghsa:GHSA-c5q4-97jw-jggh": 1794949502,
@@ -1995,6 +1996,7 @@
   "ghsa:GHSA-hfpm-4fc4-g2wc": 1794379521,
   "ghsa:GHSA-hghq-53p7-c582": 1795206748,
   "ghsa:GHSA-hhf9-qw4v-72xp": 1793909201,
+  "ghsa:GHSA-hhpj-h56m-9f2p": 1796284138,
   "ghsa:GHSA-hjqx-j4rw-g7xv": 1793314329,
   "ghsa:GHSA-hm4p-mv9w-4w8f": 1794379521,
   "ghsa:GHSA-hq2p-f2vj-v3cm": 1795159787,
@@ -5603,6 +5605,7 @@
   "nvd:CVE-2026-138082": 1795938111,
   "nvd:CVE-2026-138090": 1795938112,
   "nvd:CVE-2026-138091": 1795938114,
+  "nvd:CVE-2026-138114": 1796284142,
   "nvd:CVE-2026-138154": 1795852978,
   "nvd:CVE-2026-138165": 1795938115,
   "nvd:CVE-2026-138223": 1795984914,
@@ -5619,6 +5622,8 @@
   "nvd:CVE-2026-140365": 1796180603,
   "nvd:CVE-2026-140385": 1796180605,
   "nvd:CVE-2026-140406": 1796180607,
+  "nvd:CVE-2026-141353": 1796284144,
+  "nvd:CVE-2026-142551": 1796284145,
   "nvd:CVE-2026-14467": 1793365889,
   "nvd:CVE-2026-14492": 1795121341,
   "nvd:CVE-2026-14571": 1793193137,
