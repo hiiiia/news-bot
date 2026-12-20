@@ -50,7 +50,7 @@
   "toss-tech"
  ],
  "meta": {
-  "summary_warn_at": 1797715752
+  "summary_warn_at": 1797743880
  },
  "ids": {
   "bleeping:https://www.bleepingcomputer.com/news/apple/apple-reports-outages-affecting-icloud-mail-applecare-and-more/": 1794949502,
@@ -90,6 +90,7 @@
   "bleeping:https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/": 1795289313,
   "bleeping:https://www.bleepingcomputer.com/news/security/baker-tilly-notifies-clients-of-data-breach-at-third-party-provider/": 1794468319,
   "bleeping:https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/": 1794867577,
+  "bleeping:https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/": 1797743878,
   "bleeping:https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/": 1795206748,
   "bleeping:https://www.bleepingcomputer.com/news/security/binance-denies-data-breach-after-alleged-shinyhunters-claims/": 1794263500,
   "bleeping:https://www.bleepingcomputer.com/news/security/binance-warns-of-ios-flaw-that-could-leak-crypto-wallet-secrets/": 1794426270,
@@ -163,6 +164,7 @@
   "bleeping:https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/": 1794032032,
   "bleeping:https://www.bleepingcomputer.com/news/security/openssh-flaw-lets-attackers-log-into-password-disabled-linux-accounts/": 1793909201,
   "bleeping:https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/": 1794902829,
+  "bleeping:https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/": 1797743879,
   "bleeping:https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/": 1795121341,
   "bleeping:https://www.bleepingcomputer.com/news/security/police-arrest-354-vendors-buyers-in-global-cybercrime-crackdown/": 1794638630,
   "bleeping:https://www.bleepingcomputer.com/news/security/police-dismantles-gootloader-castlerat-stealc-malware-infrastructure/": 1794514038,
@@ -4585,6 +4587,7 @@
   "thn:https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html": 1794638630,
   "thn:https://thehackernews.com/2026/11/your-soc-sees-alert-but-does-it-know.html": 1794514038,
   "thn:https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html": 1793909236,
+  "thn:https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html": 1797743876,
   "thn:https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html": 1797715751,
   "toss-tech:https://toss.tech/article/agent-platform-foundation": 1794295801,
   "toss-tech:https://toss.tech/article/bankbook_graphic": 1795245940,
