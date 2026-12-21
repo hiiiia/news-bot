@@ -50,7 +50,7 @@
   "toss-tech"
  ],
  "meta": {
-  "summary_warn_at": 1797803195
+  "summary_warn_at": 1797832448
  },
  "ids": {
   "bleeping:https://www.bleepingcomputer.com/news/apple/apple-reports-outages-affecting-icloud-mail-applecare-and-more/": 1794949502,
@@ -3274,7 +3274,12 @@
   "nvd:CVE-2026-151064": 1797198977,
   "nvd:CVE-2026-151668": 1797343780,
   "nvd:CVE-2026-152009": 1797683464,
+  "nvd:CVE-2026-152127": 1797832441,
+  "nvd:CVE-2026-152377": 1797832442,
+  "nvd:CVE-2026-152407": 1797832444,
   "nvd:CVE-2026-15266": 1794176207,
+  "nvd:CVE-2026-153059": 1797832445,
+  "nvd:CVE-2026-153060": 1797832447,
   "nvd:CVE-2026-15309": 1794514038,
   "nvd:CVE-2026-15707": 1794867567,
   "nvd:CVE-2026-16135": 1794514038,
