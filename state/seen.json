@@ -50,7 +50,7 @@
   "toss-tech"
  ],
  "meta": {
-  "summary_warn_at": 1798699782
+  "summary_warn_at": 1798747199
  },
  "ids": {
   "bleeping:https://www.bleepingcomputer.com/news/apple/apple-reports-outages-affecting-icloud-mail-applecare-and-more/": 1794949502,
@@ -345,6 +345,7 @@
   "ghsa:GHSA-2mr3-rxrq-238c": 1795159787,
   "ghsa:GHSA-2pj4-v76f-wjvx": 1795159787,
   "ghsa:GHSA-2r3w-c2vx-fv5g": 1795478582,
+  "ghsa:GHSA-2xrw-5p2q-h55j": 1798747196,
   "ghsa:GHSA-32p6-cwhc-8r78": 1795159787,
   "ghsa:GHSA-3fhm-p725-h3g3": 1795159787,
   "ghsa:GHSA-3h63-w8jq-rrf2": 1795121341,
@@ -443,6 +444,7 @@
   "ghsa:GHSA-r7w7-vpq8-c5vv": 1794867567,
   "ghsa:GHSA-r7wg-f7r2-8wf7": 1795121341,
   "ghsa:GHSA-r9qp-pqx5-8369": 1795245940,
+  "ghsa:GHSA-rc5x-vh5v-473f": 1798747197,
   "ghsa:GHSA-rh46-vc3j-w2w3": 1796696294,
   "ghsa:GHSA-rh8m-wqhc-qmrf": 1795159787,
   "ghsa:GHSA-rvfr-cqwq-rc4j": 1794987737,
@@ -454,6 +456,7 @@
   "ghsa:GHSA-w42c-h7hr-f67p": 1795121341,
   "ghsa:GHSA-w553-pwx6-3mg9": 1794867567,
   "ghsa:GHSA-wcqj-wx85-c75p": 1795206748,
+  "ghsa:GHSA-wg5r-4h8f-3w25": 1798747194,
   "ghsa:GHSA-wj7x-58c2-5793": 1795159787,
   "ghsa:GHSA-wq26-3j2m-4hvv": 1795073960,
   "ghsa:GHSA-wr3g-j6qj-xpgh": 1795159787,
@@ -674,6 +677,7 @@
   "kev:CVE-2026-160616": 1798699774,
   "kev:CVE-2026-160618": 1798699776,
   "kev:CVE-2026-160619": 1798699778,
+  "kev:CVE-2026-160777": 1798747193,
   "kev:CVE-2026-161211": 1798574965,
   "kev:CVE-2026-23871": 1796872798,
   "kev:CVE-2026-40217": 1795034585,
@@ -1502,6 +1506,7 @@
   "nvd:CVE-2026-152377": 1797832442,
   "nvd:CVE-2026-152407": 1797832444,
   "nvd:CVE-2026-152469": 1798224666,
+  "nvd:CVE-2026-152486": 1798747198,
   "nvd:CVE-2026-152549": 1798378693,
   "nvd:CVE-2026-153059": 1797832445,
   "nvd:CVE-2026-153060": 1797832447,
